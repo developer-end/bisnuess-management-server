@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: management
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+  #Flyway-config
+  flyway:
+    enabled: true
+    validate-on-migrate: true
+    baseline-on-migrate: true
